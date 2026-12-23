@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Jamaat Kharcha",
+    "slug": "jamaat-kharcha",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.jamaatkharcha.app",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0178d2b9-34dc-47ec-8ff0-a54ca8bfdd0e"
+      }
+    }
+  }
+}
